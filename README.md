@@ -20,19 +20,19 @@
 ## 📃 my waka-time
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C444%20hrs%2032%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C448%20hrs%2014%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-812%20hrs%2055%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-820%20hrs%2025%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/%EC%A0%80%EB%8A%94%20%EC%97%AC%ED%83%9C%EA%B9%8C%EC%A7%80%20-34.89%20million%20%EC%A4%84%EC%9D%98%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EC%9E%91%EC%84%B1%ED%96%88%EC%96%B4%EC%9A%94.-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/%EC%A0%80%EB%8A%94%20%EC%97%AC%ED%83%9C%EA%B9%8C%EC%A7%80%20-36.13%20million%20%EC%A4%84%EC%9D%98%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EC%9E%91%EC%84%B1%ED%96%88%EC%96%B4%EC%9A%94.-blue?style=flat)
 
 **저는 아침형 인간이에요. 🐤** 
 
 ```text
-🌞 아침                     20833 commits       ███████░░░░░░░░░░░░░░░░░░   28.71 % 
-🌆 낮　                     40563 commits       ██████████████░░░░░░░░░░░   55.89 % 
-🌃 저녁                     8719 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.01 % 
-🌙 밤　                     2457 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 % 
+🌞 아침                     21827 commits       ███████░░░░░░░░░░░░░░░░░░   28.64 % 
+🌆 낮　                     42713 commits       ██████████████░░░░░░░░░░░   56.05 % 
+🌃 저녁                     9107 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.95 % 
+🌙 밤　                     2556 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   03.35 % 
 ```
 
 
@@ -42,42 +42,42 @@
 🕑︎ Timezone: Asia/Seoul
 
 💬 프로그래밍 언어들: 
-Markdown                 16 hrs 38 mins      ████████████░░░░░░░░░░░░░   47.75 % 
-Other                    5 hrs 54 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.98 % 
-TypeScript               5 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.52 % 
-JavaScript               2 hrs 58 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.54 % 
-Rust                     2 hrs 50 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.13 % 
+Markdown                 12 hrs 42 mins      █████████░░░░░░░░░░░░░░░░   37.94 % 
+Other                    7 hrs 24 mins       ██████░░░░░░░░░░░░░░░░░░░   22.14 % 
+TypeScript               4 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.89 % 
+JavaScript               3 hrs 29 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.41 % 
+Rust                     3 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.41 % 
 
 🔥 에디터들: 
-Claude Code              23 hrs 25 mins      █████████████████░░░░░░░░   67.23 % 
-Codex Vscode             10 hrs 56 mins      ████████░░░░░░░░░░░░░░░░░   31.39 % 
-VS Code                  28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
+Claude Code              23 hrs 13 mins      █████████████████░░░░░░░░   69.37 % 
+Codex Vscode             9 hrs 59 mins       ███████░░░░░░░░░░░░░░░░░░   29.84 % 
+VS Code                  15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
 
 💻 운영 체제들: 
-Mac                      34 hrs 50 mins      █████████████████████████   100.00 % 
+Mac                      33 hrs 29 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 34 hrs 47 mins (99.84%)
+⏱ AI Coding Time: 33 hrs 29 mins (100.0%)
 
-✍️ 41,977 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 40,413 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 27,026,152 Input Tokens, 6,008,146 Output Tokens
+🔤 32,348,059 Input Tokens, 6,233,406 Output Tokens
 
-💵 $761.89 Estimated AI Cost This Week
+💵 $782.21 Estimated AI Cost This Week
 
-🧠 108 AI Sessions, 679 AI Prompts
+🧠 174 AI Sessions, 731 AI Prompts
 
-Opus                     44,190 lines        █████████████████████████   99.92 % 
-GPT                      31 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+Opus                     41,700 lines        █████████████████████████   98.40 % 
+GPT                      674 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
 Haiku                    4 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,329 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
+📚 Verbose Prompter — average 2,919 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
