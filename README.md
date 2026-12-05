@@ -29,7 +29,7 @@
 **저는 아침형 인간이에요. 🐤** 
 
 ```text
-🌞 아침                     23898 commits       ███████░░░░░░░░░░░░░░░░░░   28.73 % 
+🌞 아침                     23899 commits       ███████░░░░░░░░░░░░░░░░░░   28.73 % 
 🌆 낮　                     46514 commits       ██████████████░░░░░░░░░░░   55.93 % 
 🌃 저녁                     10038 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.07 % 
 🌙 밤　                     2721 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
@@ -42,41 +42,41 @@
 🕑︎ Timezone: Asia/Seoul
 
 💬 프로그래밍 언어들: 
-Other                    12 hrs 31 mins      ████████░░░░░░░░░░░░░░░░░   31.84 % 
-Markdown                 11 hrs 59 mins      ████████░░░░░░░░░░░░░░░░░   30.48 % 
-TypeScript               5 hrs 29 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.97 % 
-JavaScript               3 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.98 % 
-Rust                     2 hrs 33 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.49 % 
+Other                    12 hrs 1 min        ████████████░░░░░░░░░░░░░   47.10 % 
+Markdown                 5 hrs 3 mins        █████░░░░░░░░░░░░░░░░░░░░   19.80 % 
+TypeScript               3 hrs 50 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.05 % 
+Python                   1 hr 20 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.28 % 
+JavaScript               1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 % 
 
 🔥 에디터들: 
-Claude Code              19 hrs 52 mins      █████████████░░░░░░░░░░░░   50.53 % 
-Codex Vscode             15 hrs 10 mins      ██████████░░░░░░░░░░░░░░░   38.57 % 
-VS Code                  4 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.90 % 
+Codex Vscode             13 hrs 27 mins      █████████████░░░░░░░░░░░░   52.67 % 
+Claude Code              7 hrs 52 mins       ████████░░░░░░░░░░░░░░░░░   30.84 % 
+VS Code                  4 hrs 12 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.49 % 
 
 💻 운영 체제들: 
-Mac                      39 hrs 20 mins      █████████████████████████   100.00 % 
+Mac                      25 hrs 32 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 39 hrs 20 mins (100.0%)
+⏱ AI Coding Time: 25 hrs 32 mins (100.0%)
 
-✍️ 37,958 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 25,758 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 45,158,876 Input Tokens, 6,210,356 Output Tokens
+🔤 34,180,791 Input Tokens, 4,386,738 Output Tokens
 
-💵 $783.95 Estimated AI Cost This Week
+💵 $536.72 Estimated AI Cost This Week
 
-🧠 312 AI Sessions, 1154 AI Prompts
+🧠 246 AI Sessions, 917 AI Prompts
 
-Opus                     35,693 lines        ███████████████████████░░   91.39 % 
-GPT                      3,065 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   07.85 % 
-Codex-Vscode             299 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
+Opus                     22,874 lines        ██████████████████████░░░   87.91 % 
+GPT                      2,847 lines         ███░░░░░░░░░░░░░░░░░░░░░░   10.94 % 
+Codex-Vscode             299 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 3,411 characters per prompt
+📚 Verbose Prompter — average 3,246 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
