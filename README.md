@@ -20,9 +20,9 @@
 ## 📃 my waka-time
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C457%20hrs%2011%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C462%20hrs%2052%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-837%20hrs%2025%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-843%20hrs%2022%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/%EC%A0%80%EB%8A%94%20%EC%97%AC%ED%83%9C%EA%B9%8C%EC%A7%80%20-39.12%20million%20%EC%A4%84%EC%9D%98%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EC%9E%91%EC%84%B1%ED%96%88%EC%96%B4%EC%9A%94.-blue?style=flat)
 
@@ -42,44 +42,44 @@
 🕑︎ Timezone: Asia/Seoul
 
 💬 프로그래밍 언어들: 
-Other                    14 hrs 33 mins      ████████████████░░░░░░░░░   64.09 % 
-Markdown                 3 hrs 28 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.27 % 
-TypeScript               2 hrs 54 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.83 % 
-Bash                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.45 % 
-Java                     23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
+Markdown                 4 hrs 44 mins       █████████░░░░░░░░░░░░░░░░   36.90 % 
+Other                    4 hrs 18 mins       ████████░░░░░░░░░░░░░░░░░   33.46 % 
+Python                   1 hr 22 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.68 % 
+Java                     1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.87 % 
+TypeScript               30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.99 % 
 
 🔥 에디터들: 
-Codex Vscode             12 hrs 35 mins      ██████████████░░░░░░░░░░░   55.45 % 
-Claude Code              6 hrs 18 mins       ███████░░░░░░░░░░░░░░░░░░   27.76 % 
-VS Code                  3 hrs 32 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.60 % 
-Antigravity CLI          16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.20 % 
+Claude Code              9 hrs 11 mins       ██████████████████░░░░░░░   71.52 % 
+Codex Vscode             2 hrs 10 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.86 % 
+VS Code                  1 hr 18 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.16 % 
+Antigravity CLI          11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
 
 💻 운영 체제들: 
-Mac                      22 hrs 42 mins      █████████████████████████   100.00 % 
+Mac                      12 hrs 51 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 22 hrs 42 mins (100.0%)
+⏱ AI Coding Time: 12 hrs 51 mins (100.0%)
 
-✍️ 20,284 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 19,911 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 32,470,937 Input Tokens, 3,407,797 Output Tokens
+🔤 17,706,488 Input Tokens, 2,264,332 Output Tokens
 
-💵 $477.43 Estimated AI Cost This Week
+💵 $255.54 Estimated AI Cost This Week
 
-🧠 224 AI Sessions, 816 AI Prompts
+🧠 120 AI Sessions, 350 AI Prompts
 
-Opus                     20,037 lines        ███████████████████████░░   91.54 % 
-GPT                      1,852 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   08.46 % 
+Opus                     20,644 lines        ████████████████████████░   96.74 % 
+GPT                      695 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.26 % 
 Antigravity-Cli          0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 3,475 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
+📚 Verbose Prompter — average 4,560 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
