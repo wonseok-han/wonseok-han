@@ -42,41 +42,41 @@
 🕑︎ Timezone: Asia/Seoul
 
 💬 프로그래밍 언어들: 
-Markdown                 6 hrs 19 mins       █████████████░░░░░░░░░░░░   53.75 % 
-Python                   1 hr 29 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.69 % 
-Java                     1 hr 28 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.51 % 
-Other                    1 hr 23 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.78 % 
-Bash                     27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.93 % 
+Markdown                 10 hrs 38 mins      ███████████████░░░░░░░░░░   60.36 % 
+Other                    1 hr 56 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.00 % 
+Python                   1 hr 37 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.19 % 
+Java                     1 hr 25 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.03 % 
+TypeScript               57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.46 % 
 
 🔥 에디터들: 
-Claude Code              11 hrs 25 mins      ████████████████████████░   97.14 % 
-Codex Vscode             17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.50 % 
-VS Code                  2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
+Claude Code              15 hrs 34 mins      ██████████████████████░░░   88.35 % 
+Codex Vscode             2 hrs               ███░░░░░░░░░░░░░░░░░░░░░░   11.41 % 
+VS Code                  2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
 
 💻 운영 체제들: 
-Mac                      11 hrs 45 mins      █████████████████████████   100.00 % 
+Mac                      17 hrs 38 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 45 mins (100.0%)
+⏱ AI Coding Time: 17 hrs 38 mins (100.0%)
 
-✍️ 18,836 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 20,422 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 12,573,996 Input Tokens, 2,128,576 Output Tokens
+🔤 13,570,284 Input Tokens, 2,371,491 Output Tokens
 
-💵 $202.14 Estimated AI Cost This Week
+💵 $226.05 Estimated AI Cost This Week
 
-🧠 76 AI Sessions, 260 AI Prompts
+🧠 96 AI Sessions, 386 AI Prompts
 
-Opus                     19,174 lines        █████████████████████████   100.00 % 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     20,165 lines        █████████████████████████   98.33 % 
+GPT                      342 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.67 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 6,217 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
+📚 Verbose Prompter — average 5,838 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
