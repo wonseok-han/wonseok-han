@@ -42,40 +42,19 @@
 🕑︎ Timezone: Asia/Seoul
 
 💬 프로그래밍 언어들: 
-Markdown                 2 hrs 54 mins       █████████████████░░░░░░░░   69.92 % 
-Java                     21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.81 % 
-TypeScript               19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.90 % 
-Other                    15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.22 % 
-Python                   10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.12 % 
+이번 주에 활동은 없어요.
 
 🔥 에디터들: 
-Claude Code              4 hrs 6 mins        █████████████████████████   98.99 % 
-VS Code                  2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
+이번 주에 활동은 없어요.
 
 💻 운영 체제들: 
-Mac                      4 hrs 8 mins        █████████████████████████   100.00 % 
+이번 주에 활동은 없어요.
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 8 mins (100.0%)
-
-✍️ 8,970 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 3,447,877 Input Tokens, 808,196 Output Tokens
-
-💵 $69.26 Estimated AI Cost This Week
-
-🧠 24 AI Sessions, 102 AI Prompts
-
-Opus                     9,008 lines         █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 5,056 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **저는 주로 TypeScript 언어를 사용해요.** 
