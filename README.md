@@ -24,14 +24,14 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-847%20hrs%2031%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/%EC%A0%80%EB%8A%94%20%EC%97%AC%ED%83%9C%EA%B9%8C%EC%A7%80%20-39.12%20million%20%EC%A4%84%EC%9D%98%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EC%9E%91%EC%84%B1%ED%96%88%EC%96%B4%EC%9A%94.-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/%EC%A0%80%EB%8A%94%20%EC%97%AC%ED%83%9C%EA%B9%8C%EC%A7%80%20-39.50%20million%20%EC%A4%84%EC%9D%98%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EC%9E%91%EC%84%B1%ED%96%88%EC%96%B4%EC%9A%94.-blue?style=flat)
 
 **저는 아침형 인간이에요. 🐤** 
 
 ```text
-🌞 아침                     23899 commits       ███████░░░░░░░░░░░░░░░░░░   28.73 % 
-🌆 낮　                     46515 commits       ██████████████░░░░░░░░░░░   55.93 % 
-🌃 저녁                     10038 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.07 % 
+🌞 아침                     23899 commits       ███████░░░░░░░░░░░░░░░░░░   28.72 % 
+🌆 낮　                     46555 commits       ██████████████░░░░░░░░░░░   55.95 % 
+🌃 저녁                     10039 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.06 % 
 🌙 밤　                     2721 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
 ```
 
@@ -60,11 +60,11 @@ No AI Coding Activity Tracked This Week
 **저는 주로 TypeScript 언어를 사용해요.** 
 
 ```text
-TypeScript               23 repos            █████████████░░░░░░░░░░░░   53.49 % 
-JavaScript               9 repos             █████░░░░░░░░░░░░░░░░░░░░   20.93 % 
-Python                   5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.63 % 
-Rust                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
-Shell                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
+TypeScript               24 repos            ██████████████░░░░░░░░░░░   54.55 % 
+JavaScript               9 repos             █████░░░░░░░░░░░░░░░░░░░░   20.45 % 
+Python                   5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.36 % 
+Rust                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
+Shell                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
 ```
 
 
