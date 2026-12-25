@@ -24,15 +24,15 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-847%20hrs%2031%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/%EC%A0%80%EB%8A%94%20%EC%97%AC%ED%83%9C%EA%B9%8C%EC%A7%80%20-39.58%20million%20%EC%A4%84%EC%9D%98%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EC%9E%91%EC%84%B1%ED%96%88%EC%96%B4%EC%9A%94.-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/%EC%A0%80%EB%8A%94%20%EC%97%AC%ED%83%9C%EA%B9%8C%EC%A7%80%20-40.08%20million%20%EC%A4%84%EC%9D%98%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EC%9E%91%EC%84%B1%ED%96%88%EC%96%B4%EC%9A%94.-blue?style=flat)
 
 **저는 아침형 인간이에요. 🐤** 
 
 ```text
-🌞 아침                     23907 commits       ███████░░░░░░░░░░░░░░░░░░   28.71 % 
-🌆 낮　                     46597 commits       ██████████████░░░░░░░░░░░   55.96 % 
-🌃 저녁                     10041 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.06 % 
-🌙 밤　                     2721 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
+🌞 아침                     23930 commits       ███████░░░░░░░░░░░░░░░░░░   28.67 % 
+🌆 낮　                     46735 commits       ██████████████░░░░░░░░░░░   55.98 % 
+🌃 저녁                     10054 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.04 % 
+🌙 밤　                     2762 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
 ```
 
 
